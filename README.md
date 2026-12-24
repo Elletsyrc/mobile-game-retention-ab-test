@@ -122,13 +122,13 @@ The Cookie Cats A/B test dataset on Kaggle also imports (`gate_30` = A, `gate_40
 
 ## Interface
 
-<img width="1366" height="768" alt="Screenshot (308)" src="https://github.com/user-attachments/assets/b1698b00-e26d-4d78-b8fd-1b9fa7b4661c" />
-<img width="1366" height="768" alt="Screenshot (307)" src="https://github.com/user-attachments/assets/0007e1ce-31c0-48b7-92da-67739aee82a5" />
-<img width="1366" height="768" alt="Screenshot (306)" src="https://github.com/user-attachments/assets/50ef1948-1a37-486c-b310-4643b030d31a" />
-<img width="1366" height="768" alt="Screenshot (305)" src="https://github.com/user-attachments/assets/cd860a2b-b463-4ece-ab6c-98c8ea685974" />
-<img width="1366" height="768" alt="Screenshot (304)" src="https://github.com/user-attachments/assets/f496c434-0f21-4d3c-86e2-23a83df24934" />
-<img width="1366" height="768" alt="Screenshot (303)" src="https://github.com/user-attachments/assets/a1f72d8a-23ce-4bbd-8885-fbb7d8a73378" />
 <img width="1366" height="768" alt="Screenshot (302)" src="https://github.com/user-attachments/assets/ee5fa7f3-3fca-499a-b6f3-9b6deca372f7" />
+<img width="1366" height="768" alt="Screenshot (303)" src="https://github.com/user-attachments/assets/a1f72d8a-23ce-4bbd-8885-fbb7d8a73378" />
+<img width="1366" height="768" alt="Screenshot (304)" src="https://github.com/user-attachments/assets/f496c434-0f21-4d3c-86e2-23a83df24934" />
+<img width="1366" height="768" alt="Screenshot (305)" src="https://github.com/user-attachments/assets/cd860a2b-b463-4ece-ab6c-98c8ea685974" />
+<img width="1366" height="768" alt="Screenshot (306)" src="https://github.com/user-attachments/assets/50ef1948-1a37-486c-b310-4643b030d31a" />
+<img width="1366" height="768" alt="Screenshot (307)" src="https://github.com/user-attachments/assets/0007e1ce-31c0-48b7-92da-67739aee82a5" />
+<img width="1366" height="768" alt="Screenshot (308)" src="https://github.com/user-attachments/assets/b1698b00-e26d-4d78-b8fd-1b9fa7b4661c" />
 
 
 ---
